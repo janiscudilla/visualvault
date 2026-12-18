@@ -844,10 +844,14 @@ const BUILD_52_STYLES = "/* Build 52 \u2014 compact photo editor, shared by add 
 const build52StyleTag = document.createElement("style");
 build52StyleTag.textContent = BUILD_52_STYLES;
 document.head.appendChild(build52StyleTag);
+const build53StyleTag = document.createElement("style");
+build53StyleTag.textContent = "/* Build 53 \u2014 centered handwritten captions; retains Build 52 editor */\n.instax-gallery.instax-gallery .instax-card .instax-caption {\n  height: auto; min-height: 0; padding: 1.65rem .55rem .55rem;\n  align-items: center; justify-content: flex-end; text-align: center;\n}\n.instax-gallery.instax-gallery .instax-card .instax-note.note-short,\n.instax-gallery.instax-gallery .instax-card .instax-note.note-medium,\n.instax-gallery.instax-gallery .instax-card .instax-note.note-long {\n  width: 100%; max-height: none; box-sizing: border-box;\n  padding: .12em .05em .24em; line-height: 1.4;\n  text-align: center; font-family: 'Banana Super', cursive !important;\n  -webkit-line-clamp: 2; overflow: hidden;\n}\n.instax-gallery.instax-gallery .instax-card .instax-note.note-medium { font-size: .86em; }\n.instax-gallery.instax-gallery .instax-card .instax-note.note-long { font-size: .75em; }\n.detail-modal .detail-note, .app-shell .detail-modal .detail-note {\n  font-family: 'Banana Super', cursive !important;\n  font-weight: 400; line-height: 1.5; padding: .15em 0 .25em;\n  white-space: pre-wrap; overflow-wrap: anywhere; overflow: visible;\n  max-height: none; height: auto; display: block; -webkit-line-clamp: unset;\n}\n@media (max-width: 760px) {\n  .instax-gallery.instax-gallery .instax-card .instax-caption { padding: 1.25rem .35rem .4rem; }\n}\n";
+document.head.appendChild(build53StyleTag);
+
 
 
 const TYPES = ['Idol', 'Actor', 'Soloist', 'Model', 'Athlete', 'Other'];
-const BUILD_LABEL = 'Build 52 · December 18, 2026';
+const BUILD_LABEL = 'Build 53 · December 18, 2026';
 const INITIAL_THEME = (() => {
   const saved = window.localStorage.getItem('pretty-people-theme');
   if (saved === 'light' || saved === 'dark') return saved;
